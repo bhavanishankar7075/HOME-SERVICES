@@ -1,0 +1,27 @@
+body {
+  background: #1A1A1A;
+  color: #fff;
+  font-family: 'Orbitron', sans-serif;
+  margin: 0;
+}
+
+.navbar-custom {
+  background: linear-gradient(to right, #00D4FF, #39FF14);
+  border-bottom: 4px solid #1A1A1A;
+}
+
+.navbar-custom .navbar-brand, .navbar-custom .nav-link {
+  color: #1A1A1A;
+  text-shadow: 0 0 10px #fff;
+}
+
+h2 {
+  color: #00D4FF;
+  text-shadow: 0 0 15px #39FF14;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0); }
+}
